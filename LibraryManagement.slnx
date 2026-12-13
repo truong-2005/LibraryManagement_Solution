@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Library.Backend/Library.Backend.csproj" />
+  <Project Path="Library.Data/Library.Data.csproj" />
+</Solution>
